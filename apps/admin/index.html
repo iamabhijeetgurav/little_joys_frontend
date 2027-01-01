@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#42032C" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Little Joys Admin</title>
+    <style>
+      .admin-startup { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: .75rem; background: linear-gradient(135deg, #fffaf7, #fff1f2 55%, #f9e5ed); color: #42032c; text-align: center; }
+      .admin-startup strong { font: 700 2rem Georgia, serif; }
+      .admin-startup span { color: #765d6d; font: 400 .95rem system-ui, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root">
+      <div class="admin-startup" role="status">
+        <strong>Little Joys</strong>
+        <span>Opening admin...</span>
+      </div>
+    </div>
+    <script type="module" src="/src/index.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,228 @@
+.main-home {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #fffaf7;
+    color: #42032C;
+}
+
+.home-hero {
+    position: relative;
+}
+
+.carouselHome {
+    width: 100%;
+}
+
+.carouselHome .carousel-item img {
+    height: clamp(360px, 48vw, 650px);
+    object-fit: cover;
+}
+
+.home-section-heading button {
+    border: 0;
+    background: none;
+    color: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.cakesByOccassions {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 1rem 2rem 1.5rem;
+}
+
+.home-product-section {
+    padding: 4.5rem 0 2.5rem;
+}
+
+.home-section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(66, 3, 44, .12);
+}
+
+.home-section-heading p {
+    margin: 0 0 .35rem;
+    color: #CE5959;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+.home-section-heading h2 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.1rem, 4vw, 3.8rem);
+    font-weight: 500;
+    letter-spacing: -.035em;
+}
+
+.home-section-heading button {
+    flex: 0 0 auto;
+    color: #42032C;
+    border-bottom: 1px solid #42032C;
+    padding: .2rem 0;
+}
+
+.home-cake-carousel {
+    padding: 0 2.25rem;
+}
+
+.home-cake-carousel-item {
+    padding: 0 .55rem;
+}
+
+.home-cake-card {
+    overflow: hidden;
+    border: 1px solid rgba(66, 3, 44, .1);
+    border-radius: 1.25rem;
+    background: #fff;
+    box-shadow: 0 12px 32px rgba(66, 3, 44, .07);
+}
+
+.home-cake-card button {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    color: #42032C;
+    padding: 0;
+    text-align: left;
+    cursor: pointer;
+}
+
+.home-cake-image {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.home-cake-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .35s ease;
+}
+
+.home-cake-card button:hover .home-cake-image img {
+    transform: scale(1.035);
+}
+
+.home-cake-image span {
+    position: absolute;
+    right: .75rem;
+    bottom: .75rem;
+    border-radius: 999px;
+    background: #fff;
+    color: #42032C;
+    padding: .42rem .65rem;
+    font-size: .75rem;
+    font-weight: 800;
+}
+
+.home-cake-meta {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: .75rem;
+    min-height: 82px;
+    padding: 1rem;
+}
+
+.home-cake-meta h3 {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.05;
+}
+
+.home-cake-meta span {
+    flex: 0 0 auto;
+    color: #CE5959;
+    font-size: .76rem;
+    font-weight: 800;
+}
+
+.best-sellers-section,
+.birthday-section {
+    background: #ffebeb;
+    margin: 0 -2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+.fusion-section {
+    background: #ffebeb;
+    margin: 0 -2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    margin-bottom: 1rem;
+}
+
+.home-load-status,
+.home-load-error,
+.home-section-empty {
+    color: #755267;
+}
+
+.home-load-error {
+    margin: 2.5rem 0 0;
+    padding: 1rem;
+    border-radius: .8rem;
+    background: #fff8dc;
+}
+
+.home-load-error button {
+    border: 0;
+    border-radius: 999px;
+    background: #42032C;
+    color: #fff;
+    padding: .45rem .8rem;
+}
+
+.react-multiple-carousel__arrow {
+    background: #42032C;
+}
+
+.react-multiple-carousel__arrow:hover {
+    background: #CE5959;
+}
+
+@media (max-width: 767px) {
+    .carouselHome .carousel-item img {
+        height: 330px;
+    }
+
+    .cakesByOccassions {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+
+    .home-product-section {
+        padding-top: 3.25rem;
+    }
+
+    .home-section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: .8rem;
+    }
+
+    .home-cake-carousel {
+        padding: 0 1.8rem;
+    }
+
+    .best-sellers-section,
+    .birthday-section {
+        margin-left: -1.25rem;
+        margin-right: -1.25rem;
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+}

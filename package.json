@@ -1,0 +1,11 @@
+{
+  "name": "littlejoys",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "storefront:start": "pnpm --filter littlejoys-frontend start",
+    "storefront:build": "pnpm --filter littlejoys-frontend build",
+    "admin:start": "pnpm --filter littlejoys-admin start",
+    "admin:build": "pnpm --filter littlejoys-admin build"
+  }
+}

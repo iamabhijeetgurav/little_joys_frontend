@@ -1,0 +1,18 @@
+{
+  "planHash": "667be52ca879a74d70e5ba8b7dc31e4b3e319be3785719edb30f330575e14325",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-30T07:59:40.7697372Z",
+  "retryCount": 0,
+  "resetBaseline": false,
+  "complete": false,
+  "runningStep": "tests-pass",
+  "partialOutput": "$ vitest run\r\n\u001B[33mThe CJS build of Vite\u0027s Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001B[39m\r\n\u001B[33mThe CJS build of Vite\u0027s Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001B[39m\r\n\r\n\u001B[1m\u001B[7m\u001B[36m RUN \u001B[39m\u001B[27m\u001B[22m \u001B[36mv2.1.9 \u001B[39m\u001B[90mD:/Projects/LittleJoys/Frontend/apps/storefront\u001B[39m\r\n\r\n",
+  "cleanupCompleted": true,
+  "result": {
+    "setupSucceeded": false,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [],
+    "executions": []
+  }
+}

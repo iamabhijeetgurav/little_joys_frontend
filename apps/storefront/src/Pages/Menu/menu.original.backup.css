@@ -1,0 +1,117 @@
+.item-total-price {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2%;
+    background-color: pink;
+    margin-bottom: 2%;
+    padding-right: 3%;
+    padding-left: 3%;
+}
+
+.checkout-button {
+    text-align: center;
+    background-color: #3C486B;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+    padding-top: 3px;
+    padding-bottom: 5px;
+    border-radius: 0px 0px 10px 10px;
+}
+
+.cakes-info-data {
+    border-radius: 5px;
+}
+
+.main-menu {
+    min-height: 100vh;
+}
+
+.main-menu .container-fluid {
+    overflow-x: hidden;
+}
+
+.main-menu .container-fluid > .row {
+    align-items: flex-start;
+}
+
+.addon-list {
+    max-width: 100%;
+}
+
+@media (max-width: 991px) {
+    .main-menu .container-fluid > .row {
+        row-gap: 1.25rem;
+    }
+
+    .main-menu .container-fluid > .row > .col-2,
+    .main-menu .container-fluid > .row > .col-6,
+    .main-menu .container-fluid > .row > .col-4 {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .filter-menu {
+        position: static;
+        border-right: 0;
+        border-bottom: 1px solid #dddddd;
+        padding-bottom: 0.75rem;
+    }
+
+    .filter-menu .container,
+    .filter-menu .row,
+    .filter-menu .col {
+        width: 100%;
+    }
+
+    .filter-menu .menu-list-title h2,
+    .filter-menu .filter-title {
+        text-align: left;
+    }
+
+    .main-menu .cart-view,
+    .main-menu .addon-view,
+    .main-menu .checkout {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 575px) {
+    .main-menu .container-fluid {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .all-cakes .allcakes-list {
+        width: 100%;
+    }
+
+    .all-cakes .allcakes-list > .row {
+        row-gap: 0.5rem;
+    }
+
+    .all-cakes .allcakes-list > .row > .col {
+        width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .cakecard-img {
+        text-align: center;
+    }
+
+    .cakecard-img img {
+        width: 100%;
+        max-height: 220px;
+        object-fit: cover;
+    }
+
+    .addon-list {
+        width: 100%;
+    }
+
+    .card-addon {
+        min-width: 130px;
+        margin-left: 10px;
+    }
+}

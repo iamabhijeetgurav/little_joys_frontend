@@ -1,0 +1,18 @@
+{
+  "planHash": "50c6e6c29ba805e37a2453f7d5e9b06eae8584d7b1daf925229f16f0332bc810",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-30T07:36:59.9715869Z",
+  "retryCount": 1,
+  "resetBaseline": false,
+  "complete": false,
+  "runningStep": "tests-pass",
+  "partialOutput": "$ react-scripts test\r\n",
+  "cleanupCompleted": true,
+  "result": {
+    "setupSucceeded": false,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [],
+    "executions": []
+  }
+}

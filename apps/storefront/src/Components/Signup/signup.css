@@ -1,0 +1,146 @@
+.signup {
+    box-sizing: border-box;
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 4rem 1rem 1.5rem;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255, 235, 235, 0.95), transparent 30rem),
+        linear-gradient(135deg, #fffaf7 0%, #fff1f2 55%, #f9e5ed 100%);
+}
+
+.signup::before,
+.signup::after {
+    position: absolute;
+    z-index: -1;
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+}
+
+.signup::before {
+    top: -5rem;
+    right: 8%;
+    width: 15rem;
+    height: 15rem;
+    background: rgba(206, 89, 89, 0.1);
+}
+
+.signup::after {
+    bottom: -8rem;
+    left: 7%;
+    width: 20rem;
+    height: 20rem;
+    background: rgba(66, 3, 44, 0.07);
+}
+
+.signup-card {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 34rem;
+    padding: 2.5rem;
+    border: 1px solid rgba(66, 3, 44, 0.08);
+    border-radius: 1.5rem;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 1.5rem 4rem rgba(66, 3, 44, 0.14);
+}
+
+.signup-card-heading {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.signup-card-heading > span {
+    color: #ce5959;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.signup-card-heading h1 {
+    margin: 0.6rem 0 0.4rem;
+    color: #42032c;
+    font-family: Georgia, serif;
+    font-size: clamp(1.8rem, 5vw, 2.35rem);
+    font-weight: 700;
+}
+
+.signup-card-heading p {
+    margin: 0;
+    color: #765d6d;
+    font-size: 0.95rem;
+}
+
+.signup .form-floating > .form-control {
+    box-sizing: border-box;
+    min-height: 3.5rem;
+    border: 1px solid #e8d7df;
+    border-radius: 0.8rem;
+    background-color: #fffdfd;
+}
+
+.signup .form-floating > .form-control:focus {
+    border-color: #ce5959;
+    box-shadow: 0 0 0 0.22rem rgba(206, 89, 89, 0.16);
+}
+
+.signup .form-floating > label {
+    color: #765d6d;
+}
+
+.already-exist {
+    margin: 1.25rem 0;
+    color: #765d6d;
+    text-align: center;
+}
+
+.already-exist p {
+    margin-bottom: 0;
+}
+
+.already-exist a {
+    color: #b94355;
+    font-weight: 700;
+}
+
+.already-exist a:hover {
+    color: #42032c;
+}
+
+.Signup-button .btn-success {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 0;
+    border-radius: 0.8rem;
+    background: #42032c;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.Signup-button .btn-success:hover {
+    background: #6a1648;
+    transform: translateY(-1px);
+}
+
+.signup-footer .footer-main {
+    margin-top: 0 !important;
+}
+
+@media (max-width: 480px) {
+    .signup {
+        padding: 2.5rem 1rem 1rem;
+    }
+
+    .signup-card {
+        padding: 1.5rem;
+        border-radius: 1.15rem;
+    }
+}

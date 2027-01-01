@@ -1,0 +1,27 @@
+
+# Workspace dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Local environment files
+.env.*
+!.env.example
+!.env.*.example
+
+# Editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Package manager logs
+pnpm-debug.log*
+*.log
+.env
+.env.local
+.pnp.*
+.DS_Store

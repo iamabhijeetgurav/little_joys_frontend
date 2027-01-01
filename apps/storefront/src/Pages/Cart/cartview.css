@@ -1,0 +1,64 @@
+.empty-cart {
+    text-align: center;
+}
+
+.shopping-cart-title {
+    background-color: #3C486B;
+    color: white;
+    font-size: 23px;
+    border-radius: 10px 10px 0px 0px;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 1px;
+    margin-bottom: 5px;
+}
+
+.cart-view .cakes-list,
+.cart-view .addons-list {
+    max-height: 50vh;
+    overflow-y: auto;
+}
+
+.cart-view .menu-items,
+.cart-view .addon-cart-items {
+    min-width: 0;
+}
+
+.cart-view .cakes-list,
+.cart-view .addons-list {
+    background: #fffaf7;
+}
+
+.cart-view .menu-items,
+.cart-view .addon-cart-items {
+    background: transparent;
+}
+
+.cart-view .incrementButton,
+.cart-view .decrementButton {
+    cursor: pointer;
+}
+
+@media (max-width: 575px) {
+    .cart-view .menu-items .row,
+    .cart-view .addon-cart-items .row {
+        align-items: center;
+    }
+
+    .cart-view .menu-items .col-6,
+    .cart-view .menu-items .col-3,
+    .cart-view .addon-cart-items .col-6,
+    .cart-view .addon-cart-items .col-4,
+    .cart-view .addon-cart-items .col-2 {
+        min-width: 0;
+    }
+
+    .cart-view .cake-price,
+    .cart-view .addon-price {
+        font-size: 14px !important;
+    }
+
+    .cart-view .incr-decr-quantity {
+        align-items: center;
+    }
+}

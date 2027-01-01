@@ -1,0 +1,186 @@
+.refund-policy-page {
+    min-height: 100vh;
+    background: #fffaf7;
+    color: #42032C;
+}
+
+.refund-policy-hero {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 3.25rem 2rem 2.25rem;
+}
+
+.refund-policy-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    margin: 0 0 1.1rem;
+    color: #CE5959;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+.refund-policy-kicker::before {
+    content: "";
+    width: 2.25rem;
+    height: 2px;
+    background: #CE5959;
+}
+
+.refund-policy-hero h1 {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(3rem, 6vw, 5.25rem);
+    font-weight: 500;
+    letter-spacing: -.04em;
+    line-height: .95;
+}
+
+.refund-policy-intro {
+    max-width: 720px;
+    margin: 1.35rem 0 0;
+    color: #755267;
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+
+.refund-policy-layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 760px);
+    gap: clamp(2rem, 6vw, 5.5rem);
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem 2.25rem;
+}
+
+.refund-policy-nav {
+    align-self: start;
+    position: sticky;
+    top: 1.5rem;
+    padding: 1.25rem;
+    border: 1px solid rgba(66, 3, 44, .1);
+    border-radius: 1.25rem;
+    background: #fff;
+}
+
+.refund-policy-nav strong {
+    display: block;
+    margin-bottom: .85rem;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.15rem;
+}
+
+.refund-policy-nav a {
+    display: block;
+    padding: .38rem 0;
+    color: #755267;
+    font-size: .88rem;
+    text-decoration: none;
+}
+
+.refund-policy-nav a:hover {
+    color: #CE5959;
+}
+
+.refund-policy-content {
+    min-width: 0;
+}
+
+.refund-policy-content section {
+    padding: 0 0 2.25rem;
+    border-bottom: 1px solid rgba(66, 3, 44, .11);
+    scroll-margin-top: 1.5rem;
+}
+
+.refund-policy-content section + section {
+    padding-top: 2.25rem;
+}
+
+.refund-policy-content h2 {
+    margin: 0 0 1rem;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    font-weight: 500;
+    line-height: 1.1;
+}
+
+.refund-policy-content p {
+    margin: 0 0 .85rem;
+    color: #5f4a57;
+    font-size: 1rem;
+    line-height: 1.78;
+}
+
+.refund-policy-content p:last-child {
+    margin-bottom: 0;
+}
+
+.refund-policy-content a {
+    color: #CE5959;
+    font-weight: 700;
+}
+
+.refund-policy-highlight {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: .75rem;
+    margin: 0 0 1.25rem;
+    padding: 1.25rem 1.35rem;
+    border-left: 4px solid #f5d56a;
+    border-radius: 0 .85rem .85rem 0;
+    background: #fff8dc;
+    color: #755267;
+    line-height: 1.65;
+}
+
+.refund-policy-highlight strong {
+    color: #42032C;
+}
+
+.refund-policy-note {
+    margin-top: 2.25rem;
+    padding: 1.35rem 1.5rem;
+    border-left: 4px solid #f5d56a;
+    border-radius: 0 .85rem .85rem 0;
+    background: #fff8dc;
+    color: #755267;
+    line-height: 1.65;
+}
+
+@media (max-width: 800px) {
+    .refund-policy-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .refund-policy-nav {
+        position: static;
+        display: flex;
+        gap: .25rem 1.25rem;
+        flex-wrap: wrap;
+    }
+
+    .refund-policy-nav strong {
+        flex-basis: 100%;
+    }
+}
+
+@media (max-width: 520px) {
+    .refund-policy-hero {
+        padding: 2.25rem 1.25rem 1.5rem;
+    }
+
+    .refund-policy-layout {
+        padding: 1rem 1.25rem 2rem;
+    }
+
+    .refund-policy-hero h1 {
+        font-size: 3.1rem;
+    }
+
+    .refund-policy-highlight {
+        grid-template-columns: 1fr;
+    }
+}

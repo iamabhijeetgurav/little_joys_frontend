@@ -1,0 +1,35 @@
+.place-order-button {
+    background-color: #42032C;
+    color: #fff;
+    width: fit-content;
+    padding: .75rem 1.25rem;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 999px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.order-main{
+    padding: 5px;
+}
+
+.drop-down-button{
+    text-align: right;
+}
+
+.ordered-date{
+    text-align: left;
+}
+
+.ordered-id{
+    text-align: right;
+}
+
+.order-status{
+    text-align: right;
+}
+
+.order-price{
+    text-align: right;
+}

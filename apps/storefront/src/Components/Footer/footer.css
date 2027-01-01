@@ -1,0 +1,175 @@
+.fancy-text {
+    color: #CE5959;
+    font-weight: 700;
+    text-shadow: 5px 5px 0px #f5d56a;
+}
+
+.email-address {
+    display: flex;
+}
+
+.footer-main {
+    background: inherit;
+    color: #42032C;
+    border-top: 0;
+    margin-top: 3rem;
+}
+
+.footer-copyright {
+    text-align: center;
+    padding-top: 1rem;
+    font-weight: bolder;
+    
+}
+
+.whatsapp-icon {
+    font-weight: bolder;
+}
+
+.email-address {
+    font-weight: bolder;
+}
+
+
+.location-address {
+    font-weight: bold;
+    text-align: left;
+    color: black;
+}
+
+.information-title{
+    margin-top: 10%;
+    font-weight: bolder;
+    font-size: 1.2rem;
+    margin-left: 1.2rem;
+}
+
+.information-content{
+    display: grid;
+    margin-left: 1.2rem;
+    font-size: 1rem;
+}
+
+.top-categories{
+    cursor: pointer;
+}
+
+.top-categories-title{
+    margin-top: 10%;
+    font-weight: bolder;
+    font-size: 1.2rem;
+    margin-left: 1.2rem;
+}
+
+.top-categories-list{
+    display: grid;
+    margin-left: 1.2rem;
+    font-size: 1rem;
+    color: #6F405D;
+}
+
+.top-categories-list span {
+    width: fit-content;
+    cursor: pointer;
+}
+
+.top-categories-list span:hover {
+    color: #CE5959;
+}
+
+.locations-title{
+    margin-top: 4%;
+    font-weight: bolder;
+    font-size: 1.2rem;
+    margin-left: 1.2rem;
+}
+
+.locations-list{
+    display: grid;
+    font-size: 1rem;
+    color: #6F405D;
+    font-weight: lighter;
+}
+
+.locations{
+    margin-bottom: 4%;
+}
+
+a {
+    text-decoration: none;
+    color: #6F405D;
+}
+
+@media (max-width: 767px) {
+    .footer-main {
+        margin-top: 3rem !important;
+    }
+
+    .footer-main > .row {
+        --bs-gutter-x: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .footer-main > .row > .col {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .footer-main .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .footer-main .col-6,
+    .footer-main .col-sm-4,
+    .footer-main .col-sm-1 {
+        width: 100%;
+    }
+
+    .footer-main img[alt="cake-logo"] {
+        display: block;
+        margin: 1.5rem auto 0.5rem !important;
+        max-height: 180px;
+    }
+
+    .footer-main .col-6.align-self-center {
+        text-align: center;
+        padding: 0 1rem 1.5rem;
+    }
+
+    .information-title,
+    .top-categories-title,
+    .locations-title {
+        margin-top: 1.25rem;
+        margin-left: 1.25rem;
+    }
+
+    .information-content,
+    .top-categories-list,
+    .locations-list {
+        margin-left: 1.25rem;
+    }
+
+    .locations {
+        margin-bottom: 0;
+    }
+
+    .locations .socials {
+        width: 100%;
+        padding: 1rem 1.25rem 0;
+    }
+
+    .location-address {
+        padding: 0.75rem 1.25rem 1.25rem;
+    }
+
+    .location-logo {
+        display: none;
+    }
+
+    .footer-copyright {
+        padding: 1.25rem 1rem;
+    }
+}
+

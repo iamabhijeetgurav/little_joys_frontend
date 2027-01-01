@@ -1,0 +1,95 @@
+.addon-title {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 54px;
+    box-sizing: border-box;
+    background-color: #42032C;
+    color: white;
+    border-radius: 1rem 1rem 0 0;
+    padding: .65rem 1rem;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.35rem;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-top: 15px;
+}
+
+.addon-title p {
+    margin: 0;
+}
+
+.addon-list {
+    display: flex;
+    overflow-x: auto;
+    width: 100%;
+    max-width: none;
+    gap: .75rem;
+    padding: 1rem .25rem 1.25rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.card-addon {
+    flex: 0 0 145px;
+    overflow: hidden;
+    margin: 0;
+    border: 1px solid rgba(66, 3, 44, .1);
+    border-radius: 1rem;
+    background: #fffaf7;
+    box-shadow: 0 8px 22px rgba(66, 3, 44, .09);
+    padding: 0 0 .75rem;
+    transition: transform .2s ease, border-color .2s ease;
+}
+
+.addon-card-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    height: 96px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 1rem 1rem 0 0;
+    background: #fff;
+}
+
+.card-addon:hover {
+    border-color: #CE5959;
+    transform: translateY(-3px);
+}
+
+.card-addon .row {
+    margin: .55rem 0 0;
+    padding: 0 .6rem;
+}
+
+.addon-name {
+    color: #42032C;
+    min-height: 2.2em;
+    font-size: .82rem;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.addon-price {
+    color: #CE5959;
+    text-align: center;
+}
+
+.addon-price p {
+    margin: .35rem 0 0;
+}
+
+.menu-redesign .addon-view {
+    margin-top: 1.25rem;
+}
+
+.menu-redesign .addon-list {
+    background: #fff;
+}
+
+@media (max-width: 575px) {
+    .card-addon {
+        flex-basis: 130px;
+    }
+}

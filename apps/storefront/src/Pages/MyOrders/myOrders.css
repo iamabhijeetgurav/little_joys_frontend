@@ -1,0 +1,40 @@
+.my-orders-page {
+    max-width: 760px;
+    margin: 2rem auto;
+    padding: 1rem;
+    color: #42032c;
+}
+
+.my-order-card {
+    background: #fffaf7;
+    border: 1px solid #e8d7df;
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.my-order-card header, .my-order-card li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.my-order-card .order-status-badge {
+    background: #f9e5ed;
+    color: #6a1648;
+    border-radius: 999px;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.order-delivery-details {
+    display: grid;
+    gap: 0.75rem;
+    padding: 1rem;
+    background: #fff1f2;
+    border-radius: 0.8rem;
+}
+
+.order-delivery-details dt { color: #765d6d; font-size: 0.8rem; }
+.order-delivery-details dd { margin: 0.2rem 0 0; overflow-wrap: anywhere; }

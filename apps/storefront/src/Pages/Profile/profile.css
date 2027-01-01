@@ -1,0 +1,66 @@
+.profile-page {
+    padding: clamp(2rem, 5vw, 4rem) max(1rem, calc((100% - 70rem) / 2));
+    background: linear-gradient(135deg, #fffaf7, #fff1f2 55%, #f9e5ed);
+    color: #42032c;
+    min-height: 65vh;
+}
+
+.profile-heading { margin-bottom: 2rem; }
+.profile-heading > span {
+    color: #a94055;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+.profile-heading h1 {
+    margin: 0.4rem 0;
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+}
+.profile-heading p { margin: 0; color: #765d6d; }
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: minmax(10rem, 15rem) minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: start;
+}
+.profile-nav, .profile-panel {
+    padding: 1.5rem;
+    border: 1px solid rgba(66, 3, 44, 0.09);
+    border-radius: 1.5rem;
+    background: #fffdfd;
+    box-shadow: 0 0.8rem 2.5rem rgba(66, 3, 44, 0.08);
+}
+.profile-nav { display: grid; gap: 0.4rem; padding: 0.8rem; }
+.profile-nav a, .profile-orders-link {
+    color: #6a1648;
+    font-weight: 700;
+    text-decoration: none;
+}
+.profile-nav a { padding: 0.8rem 1rem; border-radius: 0.8rem; }
+.profile-nav a[aria-current='page'] { background: #42032c; color: white; }
+.profile-nav a:hover:not([aria-current]) { background: #f9e5ed; }
+.profile-panel { min-width: 0; }
+.profile-panel h2 { font-family: Georgia, serif; font-weight: 700; color: #42032c; }
+.profile-description { color: #765d6d; }
+.profile-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: 0.8rem;
+    margin: 1.5rem 0 0;
+}
+.profile-details > div { padding: 1rem; background: #fff1f2; border-radius: 0.9rem; }
+.profile-details dt { color: #765d6d; font-size: 0.8rem; }
+.profile-details dd { margin: 0.25rem 0 0; font-weight: 700; overflow-wrap: anywhere; }
+.profile-panel h4 { font-family: Georgia, serif; font-weight: 700; color: #42032c; }
+.profile-orders-link { display: inline-block; margin-top: 1rem; }
+.profile-orders-link:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+    .profile-layout { grid-template-columns: minmax(0, 1fr); }
+    .profile-nav { display: flex; flex-wrap: wrap; }
+    .profile-panel { padding: 1rem; }
+}
