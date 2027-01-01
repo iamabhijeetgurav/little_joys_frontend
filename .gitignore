@@ -25,3 +25,6 @@ pnpm-debug.log*
 .env.local
 .pnp.*
 .DS_Store
+
+# Temporary migration reports
+.tsupgrader/
